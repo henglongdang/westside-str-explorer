@@ -1,0 +1,16 @@
+{
+  "source": "Inside Airbnb, Los Angeles detailed listings",
+  "source_url": "https://data.insideairbnb.com/united-states/ca/los-angeles/2026-09-14/data/listings.csv.gz",
+  "snapshot_date": "2026-09-14",
+  "prepared_on": "2026-12-13",
+  "rows_raw": 43781,
+  "rows_study_area": 6557,
+  "rows_after_na": 5313,
+  "rows_final": 5207,
+  "price_trim_low": 52,
+  "price_trim_high": 4702.48,
+  "ucla_lat": 34.0689,
+  "ucla_lon": -118.4452,
+  "core_hoods": ["Westwood", "Brentwood", "Sawtelle", "Palms", "Santa Monica"],
+  "westside_hoods": ["Bel-Air", "Beverly Hills", "Century City", "West Los Angeles", "Rancho Park", "Cheviot Hills", "Beverlywood", "Mar Vista", "Culver City", "Venice", "Del Rey", "Pacific Palisades"]
+}

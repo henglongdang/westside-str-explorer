@@ -1,0 +1,42 @@
+Westside STR Explorer
+Copyright (c) 2026 Henglong Dang. All rights reserved.
+
+PROPRIETARY LICENSE: VIEW ONLY
+
+1. Ownership. The source code, application design, user interface, written
+   documentation, illustrations, and derived analysis in this repository (the
+   "Work") are the exclusive property of Henglong Dang (the "Author").
+
+2. Permitted use. You may view the Work, including its source code, and use
+   the publicly hosted application for personal, non-commercial exploration.
+
+3. Prohibited use. Without the Author's prior written permission, you may not:
+     a. copy, reproduce, or clone the Work, in whole or in part;
+     b. modify, adapt, translate, or create derivative works based on it;
+     c. distribute, publish, sublicense, sell, rent, or host the Work or any
+        derivative of it, publicly or privately;
+     d. remove or alter any copyright, authorship, or license notice; or
+     e. present the Work, or any part of it, as your own.
+
+4. Platform terms. If this repository is hosted on a platform such as GitHub,
+   the platform's terms of service may let users view and fork public
+   repositories on that platform. Those terms do not grant any right beyond
+   what they strictly require; every other right stays reserved under this
+   license.
+
+5. Third-party data and software. This license does not cover:
+     - Listing and boundary data from Inside Airbnb (https://insideairbnb.com),
+       which is licensed under Creative Commons Attribution 4.0
+       International (CC BY 4.0) and is used here with attribution; or
+     - Open-source R packages, fonts, and map tiles used by the application,
+       which remain under their own licenses.
+
+6. No warranty. The Work is provided "as is", without warranty of any kind,
+   express or implied, including but not limited to warranties of accuracy,
+   merchantability, or fitness for a particular purpose. The Author is not
+   liable for any claim, damages, or other liability arising from use of the
+   Work. Figures shown are estimates from a public data snapshot and are not
+   legal, financial, or real-estate advice.
+
+7. Permissions. To request permission for any use not granted above, contact
+   the Author through the profile linked in this repository.

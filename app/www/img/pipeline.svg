@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 190" role="img" aria-labelledby="pt pd">
+  <title id="pt">Data preparation pipeline</title>
+  <desc id="pd">Five steps: the raw Inside Airbnb snapshot of 43,781 listings is narrowed to 17 Westside neighborhoods (6,557), incomplete and duplicate rows are removed (5,313), prices are trimmed at the 1st and 99th percentile (5,207), and derived fields such as distance to UCLA are added before the app loads the data.</desc>
+  <style>
+    text{font-family:'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-variant-numeric:tabular-nums}
+    .k{font-size:13px;font-weight:600;fill:#8A928E}
+    .h{font-size:14px;font-weight:600;fill:#1C2321}
+    .n{font-size:28px;font-weight:650;fill:#1C2321;letter-spacing:-.5px}
+    .s{font-size:12px;fill:#5E6763}
+    .rule{stroke:#DCDFDB;stroke-width:1}
+    .track{fill:#E8EAE7}
+    .bar{fill:#2E4A62}
+  </style>
+
+  <g transform="translate(0 16)">
+    <text class="k" x="0" y="14">1</text>
+    <text class="h" x="18" y="14">Raw snapshot</text>
+    <text class="n" x="0" y="58">43,781</text>
+    <text class="s" x="0" y="82">listings and 90 fields,</text>
+    <text class="s" x="0" y="99">Los Angeles County</text>
+    <rect class="track" x="0" y="130" width="150" height="6"/><rect class="bar" x="0" y="130" width="150" height="6"/>
+  </g>
+  <line class="rule" x1="174" y1="16" x2="174" y2="160"/>
+
+  <g transform="translate(196 16)">
+    <text class="k" x="0" y="14">2</text>
+    <text class="h" x="18" y="14">Study area</text>
+    <text class="n" x="0" y="58">6,557</text>
+    <text class="s" x="0" y="82">in 17 Westside</text>
+    <text class="s" x="0" y="99">neighborhoods</text>
+    <rect class="track" x="0" y="130" width="150" height="6"/><rect class="bar" x="0" y="130" width="22.5" height="6"/>
+  </g>
+  <line class="rule" x1="370" y1="16" x2="370" y2="160"/>
+
+  <g transform="translate(392 16)">
+    <text class="k" x="0" y="14">3</text>
+    <text class="h" x="18" y="14">Complete rows</text>
+    <text class="n" x="0" y="58">5,313</text>
+    <text class="s" x="0" y="82">after dropping missing,</text>
+    <text class="s" x="0" y="99">invalid and duplicate rows</text>
+    <rect class="track" x="0" y="130" width="150" height="6"/><rect class="bar" x="0" y="130" width="18.2" height="6"/>
+  </g>
+  <line class="rule" x1="566" y1="16" x2="566" y2="160"/>
+
+  <g transform="translate(588 16)">
+    <text class="k" x="0" y="14">4</text>
+    <text class="h" x="18" y="14">Price outliers trimmed</text>
+    <text class="n" x="0" y="58">5,207</text>
+    <text class="s" x="0" y="82">keeping $52 to $4,702</text>
+    <text class="s" x="0" y="99">a night (1st to 99th pct.)</text>
+    <rect class="track" x="0" y="130" width="150" height="6"/><rect class="bar" x="0" y="130" width="17.8" height="6"/>
+  </g>
+  <line class="rule" x1="762" y1="16" x2="762" y2="160"/>
+
+  <g transform="translate(784 16)">
+    <text class="k" x="0" y="14">5</text>
+    <text class="h" x="18" y="14">Derived</text>
+    <text class="n" x="0" y="58">+10</text>
+    <text class="s" x="0" y="82">fields: distance,</text>
+    <text class="s" x="0" y="99">travel time, host size</text>
+  </g>
+</svg>

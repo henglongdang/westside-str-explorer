@@ -1,0 +1,21 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user
+
+# Deployment credentials and records (never commit tokens)
+rsconnect/
+app/rsconnect/
+.Renviron
+
+# Uncompressed raw data (the 27 MB .gz is kept for reproducibility)
+data-raw/*.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.swp

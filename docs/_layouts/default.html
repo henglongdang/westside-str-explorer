@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if page.url == "/" %}{% assign page_title = site.title %}{% else %}{% assign page_title = page.title | append: " | " | append: site.title %}{% endif %}
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <meta name="author" content="{{ site.author }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/logo.svg' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <img src="{{ '/assets/logo.svg' | relative_url }}" alt="" width="20" height="20">
+        <span>{{ site.title }}</span>
+      </a>
+      <nav class="site-nav" aria-label="Documentation">
+        {% for item in site.nav %}
+          {% assign active = false %}
+          {% if page.url == item.url %}{% assign active = true %}{% endif %}
+          <a href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+      <a class="header-app" href="{{ site.app_url }}">Open the app</a>
+    </div>
+  </header>
+
+  <main id="content" class="wrap content">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 {{ site.author }}. All rights reserved.</span>
+      <span>Data from <a href="https://insideairbnb.com">Inside Airbnb</a> (CC BY 4.0)</span>
+      <span><a href="{{ site.repo_url }}">Source on GitHub</a></span>
+      <span><a href="{{ site.repo_url }}/blob/main/CHANGELOG.md">Changelog</a></span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var blocks = document.querySelectorAll("pre code.language-mermaid, code.language-mermaid");
+      if (!blocks.length) return;
+      blocks.forEach(function (code) {
+        var div = document.createElement("div");
+        div.className = "mermaid";
+        div.textContent = code.textContent;
+        var pre = code.closest("pre") || code;
+        var host = pre.closest("div.language-mermaid") || pre;
+        host.replaceWith(div);
+      });
+      var s = document.createElement("script");
+      s.src = "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js";
+      s.onload = function () {
+        mermaid.initialize({
+          startOnLoad: false, theme: "base",
+          themeVariables: {
+            fontFamily: "Public Sans, system-ui, sans-serif", fontSize: "14px",
+            primaryColor: "#FFFFFF", primaryBorderColor: "#C5CAC6", primaryTextColor: "#1C2321",
+            lineColor: "#5E6763", secondaryColor: "#F2F3F1", tertiaryColor: "#F2F3F1"
+          }
+        });
+        mermaid.run({ querySelector: ".mermaid" });
+      };
+      document.body.appendChild(s);
+    })();
+  </script>
+</body>
+</html>

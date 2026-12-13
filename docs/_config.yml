@@ -1,0 +1,47 @@
+title: Westside STR Explorer
+description: Documentation for an interactive look at short-term rentals in the neighborhoods around UCLA.
+author: Henglong Dang
+baseurl: /westside-str-explorer
+url: https://henglongdang.github.io
+app_url: https://westsidestr.shinyapps.io/westside-str-explorer/
+repo_url: https://github.com/henglongdang/westside-str-explorer
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter_opts:
+    disable: true
+
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+relative_links:
+  enabled: true
+titles_from_headings:
+  enabled: true
+  strip_title: false
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+nav:
+  - title: Overview
+    url: /
+  - title: User guide
+    url: /USER_GUIDE.html
+  - title: Specification
+    url: /SPECIFICATION.html
+  - title: Methodology
+    url: /METHODOLOGY.html
+  - title: Data dictionary
+    url: /DATA_DICTIONARY.html
+  - title: Deployment
+    url: /DEPLOYMENT.html
+
+exclude:
+  - README.md

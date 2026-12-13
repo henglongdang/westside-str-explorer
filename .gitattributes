@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.gz binary
+app/data/*.csv linguist-generated
+app/data/*.geojson linguist-generated
+data-raw/*.geojson linguist-generated
+docs/** linguist-documentation
