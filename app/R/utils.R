@@ -6,7 +6,7 @@
 
 #' Great-circle distance between two points, in kilometers.
 #'
-#' Haversine formula on a sphere with radius 6,371 km. Vectorised over every
+#' Haversine formula on a sphere with radius 6,371 km. Vectorized over every
 #' argument. See https://en.wikipedia.org/wiki/Haversine_formula
 #'
 #' @param lat1,lon1 Latitude and longitude of the first point(s), in degrees.

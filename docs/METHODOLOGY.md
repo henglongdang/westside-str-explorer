@@ -142,7 +142,7 @@ rating_score = max(0, (rating − 3.5) / 1.5)   (unrated → 0.5)
    simply omit the number.
 8. **Associations, not causes.** Distance effects mix proximity with
    neighborhood character (beach access, hillside homes, zoning).
-9. **Trimming.** Removing the top and bottom 1% stabilises charts, but the
+9. **Trimming.** Removing the top and bottom 1% stabilizes charts, but the
    remaining maximum ($4,702) is still far above the median. Use log scales
    and medians.
 

@@ -1,4 +1,4 @@
-# User Guide
+# User guide
 
 How to get the most out of **Westside STR Explorer**. The same guide, in
 shorter form, is built into the app under **About → How to use**.
@@ -152,7 +152,7 @@ off the long-term market:
 | Registration number shown | In City of LA neighborhoods only, the share of short-stay (<30 night) listings that display a Home-Sharing registration. Santa Monica, Beverly Hills and Culver City have their own rules and are excluded. |
 
 The charts cover the Lorenz curve of listings per host, the 15 largest
-operators (anonymised as *Host 1…15*), the minimum-stay mix, registration
+operators (anonymized as *Host 1…15*), the minimum-stay mix, registration
 status by neighborhood, estimated annual revenue by room type, and year-round
 whole-home rentals by neighborhood.
 

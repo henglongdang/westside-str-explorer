@@ -6,7 +6,7 @@ test_that("haversine_km matches known distances", {
   expect_gt(d, 7.5); expect_lt(d, 8.5)
   # One degree of latitude is about 111.2 km
   expect_equal(haversine_km(0, 0, 1, 0), 111.19, tolerance = 0.01)
-  # Symmetric and vectorised
+  # Symmetric and vectorized
   expect_equal(haversine_km(34, -118, 35, -117), haversine_km(35, -117, 34, -118))
   expect_length(haversine_km(c(34, 35), c(-118, -118), UCLA_LAT, UCLA_LON), 2)
 })

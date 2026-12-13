@@ -1,4 +1,4 @@
-# Data Dictionary
+# Data dictionary
 
 `app/data/listings_clean.csv` has one row per listing: **5,207 rows × 40 columns**.
 Produced by `data-raw/prepare_data.R`. See [METHODOLOGY.md](METHODOLOGY.md) for
@@ -64,7 +64,7 @@ how each field is derived.
 
 | Field | Type | Source | Description | Example |
 |---|---|---|---|---|
-| `host_id` | text (digits) | IA | Airbnb host ID; shown in the app only as anonymised ranks | `386571163` |
+| `host_id` | text (digits) | IA | Airbnb host ID; shown in the app only as anonymized ranks | `386571163` |
 | `host_since` | date | IA | Date the host joined | `2019-04-02` |
 | `host_is_superhost` | logical | IA | Superhost badge at scrape time | `FALSE` |
 | `calculated_host_listings_count` | integer | IA | Host's total LA listings | `2` |

@@ -1,9 +1,9 @@
-# Product & Technical Specification
+# Specification
 
-**Product:** Westside STR Explorer
-**Version:** 2.1.0
-**Author:** Henglong Dang
-**Status:** Released (deployment-ready)
+- **Product:** Westside STR Explorer
+- **Version:** 2.1.0
+- **Author:** Henglong Dang
+- **Status:** Released and live
 
 ---
 
@@ -94,7 +94,7 @@ listings.
 |---|---|
 | H-1 | KPIs: count and share of entire homes with availability ≥ 180 days; share from 21+ listing operators; Gini of listings per host; share of City of LA short-stay listings that display a registration number. |
 | H-2 | Lorenz curve annotated with the share held by the top 10% of hosts. |
-| H-3 | Top 15 operators, anonymised, stacked by room type. |
+| H-3 | Top 15 operators, anonymized, stacked by room type. |
 | H-4 | Minimum-stay distribution, split into short-stay and monthly-plus. |
 | H-5 | Registration status by neighborhood (City of LA only). |
 | H-6 | Estimated revenue by room type (log scale); year-round whole-home rentals by neighborhood. |

@@ -92,3 +92,11 @@ div.highlighter-rouge pre { margin: 0; }
   table:has(img) { display: block; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Short ID or label columns should not wrap (e.g. "G-1") */
+table td:first-child { white-space: nowrap; }
+table:has(img) td:first-child { white-space: normal; }
+hr + h2 { border-top: 0; padding-top: 0; }
+h1 + ul { color: var(--muted); list-style: none; padding: 0; font-size: .9375rem; }
+h1 + ul li { margin-bottom: .15rem; }
+h1 + ul strong { color: var(--ink); }
